@@ -1,0 +1,37 @@
+# ビルド生成物
+build/
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lst
+
+# CMake / 静的解析ツール用
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# CubeMX / CubeIDE の自動生成・一時ファイル
+.mxproject
+*.launch
+.settings/
+.cproject
+.project
+
+# VS Code（環境依存パスが混ざるため基本は除外）
+.vscode/
+
+# OS・エディタの一時ファイル
+.DS_Store
+Thumbs.db
+*~
+
+AGENTS.md
